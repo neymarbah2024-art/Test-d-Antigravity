@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#05070B"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#grad)" stroke-width="2"/>
+  <path d="M18 20H28.5C32.09 20 34.5 22.1 34.5 25.2C34.5 27.6 33.1 29.3 30.9 29.9C33.6 30.5 35.3 32.5 35.3 35.4C35.3 39 32.6 41.5 28.6 41.5H18V20ZM23 28.5H27.8C29.4 28.5 30.3 27.6 30.3 26.2C30.3 24.8 29.4 24 27.8 24H23V28.5ZM23 37.5H28.1C29.9 37.5 31 36.5 31 34.9C31 33.3 29.9 32.3 28.1 32.3H23V37.5Z" fill="#F8FAFC"/>
+  <path d="M36 24H43.5C46.5 24 48.6 25.8 48.6 28.4C48.6 30.4 47.4 31.8 45.6 32.3C47.9 32.8 49.4 34.5 49.4 37C49.4 40 47.1 42 43.7 42H36V24ZM40.2 31.1H43.1C44.4 31.1 45.2 30.4 45.2 29.2C45.2 28.1 44.4 27.4 43.1 27.4H40.2V31.1ZM40.2 38.6H43.4C44.9 38.6 45.8 37.8 45.8 36.5C45.8 35.1 44.9 34.3 43.4 34.3H40.2V38.6Z" fill="url(#grad)"/>
+  <defs>
+    <linearGradient id="grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+</svg>
